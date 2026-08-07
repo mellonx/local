@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+jwt:
+  secret: "your-secret-key-change-this-in-production"
+  expiration: 24h
+
+database:
+  host: localhost
+  port: 3306
+  username: root
+  password: password
+  dbname: scaffold_db
+
+redis:
+  host: localhost
+  port: 6379
+  password: ""
+  db: 0
